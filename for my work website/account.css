@@ -1,0 +1,188 @@
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* HEADER */
+.account-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #111111;
+    border-bottom: 1px solid #c9a227;
+}
+
+.logo {
+    color: #c9a227;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: #c9a227;
+}
+
+/* MAIN CONTAINER */
+.account-container {
+    width: 90%;
+    max-width: 480px;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.account-container h1 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #aaaaaa;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* ACCOUNT CARD */
+.account-card {
+    background: #151515;
+    padding: 30px;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* TABS */
+.account-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.tab {
+    flex: 1;
+    padding: 12px 8px;
+    background: transparent;
+    color: #aaaaaa;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.tab.active {
+    background: #c9a227;
+    color: #080808;
+    border-color: #c9a227;
+    font-weight: bold;
+}
+
+/* FORM */
+form {
+    text-align: left;
+}
+
+form[hidden] {
+    display: none;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    background: #0b0b0b;
+    color: #ffffff;
+    border: 1px solid #383838;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #c9a227;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #c9a227;
+    color: #080808;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #e2bd42;
+}
+
+.message {
+    margin-top: 15px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 500px) {
+    .account-header {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .back-link {
+        font-size: 12px;
+    }
+
+    .account-container {
+        margin: 40px auto;
+    }
+
+    .account-container h1 {
+        font-size: 23px;
+    }
+
+    .account-card {
+        padding: 22px 18px;
+    }
+}
+fieldset {
+    border: 1px solid #c9a227;
+    border-radius: 8px;
+    padding: 20px 15px;
+}
+
+legend {
+    color: #c9a227;
+    padding: 0 10px;
+    font-size: 14px;
+    font-weight: bold;
+}

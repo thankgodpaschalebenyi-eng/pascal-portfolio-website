@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VS Code Screen Saver</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="VS Code Screen Saver.css" />
+  </head>
+  <body>
+    <div class="editor-window">
+      <div class="titlebar">
+        <div class="traffic-lights">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+
+        <div class="tabs">
+          <span class="tab active">main.py</span>
+          <span class="tab">config.py</span>
+          <span class="tab">renderer.py</span>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <div class="side-item active">main.py</div>
+        <div class="side-item">ui.py</div>
+        <div class="side-item">assets</div>
+        <div class="side-item">settings</div>
+        <div class="side-item">theme</div>
+      </aside>
+
+      <main class="code-panel">
+        <div class="code-lines">
+          <span class="line"><span class="purple">import</span> <span class="blue">pygame</span></span>
+          <span class="line"><span class="purple">from</span> <span class="blue">random</span> <span class="purple">import</span> randint</span>
+          <span class="line"><span class="purple">def</span> <span class="yellow">create_scene</span>():</span>
+          <span class="line">    <span class="green"># generate animated motion</span></span>
+          <span class="line">    <span class="blue">window</span> = <span class="yellow">setup_window</span>(<span class="orange">"VIBZHUB"</span>)</span>
+          <span class="line">    <span class="blue">screen</span>.fill((<span class="orange">18</span>, <span class="orange">12</span>, <span class="orange">30</span>))</span>
+          <span class="line">    <span class="blue">player</span> = <span class="yellow">draw_character</span>()</span>
+          <span class="line">    <span class="purple">return</span> <span class="blue">window</span></span>
+          <span class="line"></span>
+          <span class="line"><span class="purple">for</span> <span class="blue">frame</span> <span class="purple">in</span> <span class="yellow">range</span>(<span class="orange">1000</span>):</span>
+          <span class="line">    <span class="blue">camera_x</span> += <span class="yellow">sin</span>(frame / <span class="orange">15</span>)</span>
+          <span class="line">    <span class="blue">render</span>(<span class="blue">player</span>, <span class="blue">scene</span>)</span>
+          <span class="line">    <span class="blue">update</span>()</span>
+          <span class="line"></span>
+          <span class="line"><span class="green"># elegant wallpaper</span></span>
+          <span class="line"><span class="purple">if</span> <span class="blue">__name__</span> == <span class="orange">"__main__"</span>:</span>
+          <span class="line">    <span class="yellow">create_scene</span>()</span>
+        </div>
+
+        <div class="portrait-wrap">
+          <div class="portrait-glow"></div>
+          <div class="portrait">
+            <div class="hair"></div>
+            <div class="face"></div>
+            <div class="eye left"></div>
+            <div class="eye right"></div>
+            <div class="neck"></div>
+            <div class="cloth"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

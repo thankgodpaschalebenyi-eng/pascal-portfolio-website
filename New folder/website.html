@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="website.css">
+</head>
+<body id="top">
+    <header class="header">
+        <div class="logo">Amara's <span>Kitchen</span></div>
+
+        <nav class="nav" aria-label="Main navigation">
+            <a href="#menu">Menu</a>
+            <a href="#story">Our Story</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <div class="hero-copy">
+            <p class="tagline">Open Tuesday – Sunday, 11am – 9pm</p>
+
+            <h1>Real Nigerian flavor,<br>cooked slow, served<br>warm.</h1>
+
+            <p class="description">
+                Jollof, suya, and stew recipes passed down three generations — now on your table in Suleja.
+            </p>
+
+            <div class="cta-group">
+                <a class="btn btn-primary" href="#menu">See the Menu</a>
+                <a class="btn btn-secondary" href="#contact">Book a Table</a>
+            </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+            <div class="glow glow-one"></div>
+            <div class="glow glow-two"></div>
+        </div>
+
+        <marquee class="marquee" behavior="scroll" direction="left">
+            Fresh Zobo, made Daily  &nbsp;&nbsp;&nbsp;&nbsp; .&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    Pepered Turkey -- Weekend only  &nbsp; &nbsp;&nbsp;.  &nbsp;&nbsp;&nbsp; today's Spacial: Smoky jellof rice &nbsp;&nbsp;&nbsp; .&nbsp;&nbsp;&nbsp;
+            Fresh Zobo, made Daily   &nbsp;&nbsp;&nbsp;.  &nbsp;&nbsp;&nbsp;  Pepered Turkey -- Weekend only  &nbsp;&nbsp;&nbsp; .  &nbsp;&nbsp;&nbsp;&nbsp; today's Spacial: Smoky jellof rice  &nbsp;&nbsp;.&nbsp;&nbsp;&nbsp;
+            Fresh Zobo, made Daily   &nbsp;&nbsp;&nbsp;&nbsp;.  &nbsp;&nbsp;&nbsp;  Pepered Turkey -- Weekend only  &nbsp;&nbsp;&nbsp; .  &nbsp;&nbsp;&nbsp; today's Spacial: Smoky jellof rice  &nbsp;&nbsp;&nbsp;.&nbsp;&nbsp;&nbsp;
+            Fresh Zobo, made Daily   &nbsp;&nbsp;&nbsp;.&nbsp;&nbsp;&nbsp;&nbsp;    Pepered Turkey -- Weekend only  &nbsp;&nbsp;&nbsp; .   &nbsp;&nbsp;&nbsp;today's Spacial: Smoky jellof rice &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; .&nbsp;&nbsp;&nbsp;
+        </marquee>
+    </main>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+            <p class="section-kicker">01 — The menu</p>
+            <h2 id="menu-title">Dishes worth the wait</h2>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+            <button class="menu-tab is-active" type="button" role="tab" aria-selected="true" data-category="mains">Mains</button>
+            <button class="menu-tab" type="button" role="tab" aria-selected="false" data-category="grills">Grills</button>
+            <button class="menu-tab" type="button" role="tab" aria-selected="false" data-category="drinks">Drinks</button>
+        </div>
+
+        <div class="menu-grid" aria-live="polite">
+            <article class="dish-card" data-category="mains"><div class="dish-topline"><h3>Smoky Party Jollof</h3><span>₦3,500</span></div><p>Long-grain rice, slow-smoked peppers, thyme.</p></article>
+            <article class="dish-card" data-category="mains"><div class="dish-topline"><h3>Egusi &amp; Pounded Yam</h3><span>₦4,000</span></div><p>Melon seed stew, assorted meat, spinach.</p></article>
+            <article class="dish-card" data-category="mains"><div class="dish-topline"><h3>Native Jollof &amp; Fish</h3><span>₦4,200</span></div><p>Palm oil rice, grilled croaker, plantain.</p></article>
+            <article class="dish-card" data-category="mains"><div class="dish-topline"><h3>Ofada Rice &amp; Ayamase</h3><span>₦3,800</span></div><p>Local rice with green pepper sauce, boiled egg.</p></article>
+            <article class="dish-card is-hidden" data-category="grills"><div class="dish-topline"><h3>Suya Platter</h3><span>₦4,500</span></div><p>Spiced beef skewers, onions, tomatoes, yaji.</p></article>
+            <article class="dish-card is-hidden" data-category="grills"><div class="dish-topline"><h3>Charred Peppered Turkey</h3><span>₦5,000</span></div><p>Smoky turkey, house pepper sauce, fresh herbs.</p></article>
+            <article class="dish-card is-hidden" data-category="grills"><div class="dish-topline"><h3>Grilled Croaker</h3><span>₦6,500</span></div><p>Whole fish, lemon, herbs, and house pepper sauce.</p></article>
+            <article class="dish-card is-hidden" data-category="grills"><div class="dish-topline"><h3>Chicken Yaji Skewers</h3><span>₦4,800</span></div><p>Charcoal-grilled chicken, suya spice, onions.</p></article>
+            <article class="dish-card is-hidden" data-category="grills"><div class="dish-topline"><h3>Grilled Asun</h3><span>₦5,500</span></div><p>Smoky goat meat, peppers, onions, and garlic.</p></article>
+            <article class="dish-card is-hidden" data-category="grills"><div class="dish-topline"><h3>BBQ Beef Short Ribs</h3><span>₦7,000</span></div><p>Slow-grilled beef ribs, pepper glaze, fresh herbs.</p></article>
+            <article class="dish-card is-hidden" data-category="drinks"><div class="dish-topline"><h3>Fresh Zobo</h3><span>₦1,200</span></div><p>Hibiscus, pineapple, ginger, and a little spice.</p></article>
+            <article class="dish-card is-hidden" data-category="drinks"><div class="dish-topline"><h3>Palm Wine Cooler</h3><span>₦1,800</span></div><p>Chilled palm wine, citrus, mint, and bitters.</p></article>
+            <article class="dish-card is-hidden" data-category="drinks"><div class="dish-topline"><h3>Chapman</h3><span>₦1,500</span></div><p>Fruity citrus mix, grenadine, bitters, and soda.</p></article>
+            <article class="dish-card is-hidden" data-category="drinks"><div class="dish-topline"><h3>Ginger Pineapple Juice</h3><span>₦1,300</span></div><p>Fresh pineapple, ginger, lime, and mint.</p></article>
+            <article class="dish-card is-hidden" data-category="drinks"><div class="dish-topline"><h3>Chilled Palm Wine</h3><span>₦1,600</span></div><p>Fresh palm wine served cold with lime.</p></article>
+            <article class="dish-card is-hidden" data-category="drinks"><div class="dish-topline"><h3>Red Wine Glass</h3><span>₦3,000</span></div><p>Full-bodied red wine, served chilled or at room temperature.</p></article>
+            <article class="dish-card is-hidden" data-category="drinks"><div class="dish-topline"><h3>White Wine Glass</h3><span>₦3,000</span></div><p>Bright, crisp white wine with a clean finish.</p></article>
+            <article class="dish-card is-hidden" data-category="drinks"><div class="dish-topline"><h3>Ginger Beer</h3><span>₦1,400</span></div><p>Spicy homemade ginger drink with lemon and ice.</p></article>
+        </div>
+    </section>
+
+    <section class="story-section" id="story" aria-labelledby="story-title">
+        <div class="story-copy">
+            <p class="section-kicker">02 — Our story</p>
+            <h2 id="story-title">Started in a family kitchen,<br>2011</h2>
+            <p class="story-description">
+                Amara's Kitchen began as Sunday lunch for the neighbours. Fifteen years later, the pepper soup recipe hasn't changed — we just added more chairs.
+            </p>
+
+            <div class="story-stats" aria-label="Amara's Kitchen milestones">
+                <div class="story-stat">
+                    <strong>15+</strong>
+                    <span>Years Cooking</span>
+                </div>
+                <div class="story-stat">
+                    <strong>40</strong>
+                    <span>Dishes on Rotation</span>
+                </div>
+                <div class="story-stat">
+                    <strong>3</strong>
+                    <span>Generations of Recipes</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="story-visual" aria-hidden="true"></div>
+    </section>
+
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="gallery-heading">
+            <p class="section-kicker">03 — Gallery</p>
+            <h2 id="gallery-title">A peek into the kitchen</h2>
+        </div>
+
+        <div class="gallery-grid" aria-label="Gallery preview">
+            <div class="gallery-panel gallery-panel-large" role="img" aria-label="Dark green kitchen scene"></div>
+            <div class="gallery-panel gallery-panel-orange" role="img" aria-label="Warm orange kitchen detail"></div>
+            <div class="gallery-panel gallery-panel-red" role="img" aria-label="Red pepper and spice detail"></div>
+        </div>
+    </section>
+
+    <section class="reviews-section" id="reviews" aria-labelledby="reviews-title">
+        <div class="reviews-heading">
+            <p class="section-kicker">04 — Reviews</p>
+            <h2 id="reviews-title">What people are saying</h2>
+        </div>
+
+        <div class="reviews-carousel" aria-live="polite">
+            <button class="review-arrow review-arrow-previous" type="button" aria-label="Previous review">&#8592;</button>
+            <div class="review-slide">
+                <blockquote class="review-quote"></blockquote>
+                <p class="review-author"></p>
+            </div>
+            <button class="review-arrow review-arrow-next" type="button" aria-label="Next review">&#8594;</button>
+        </div>
+
+        <div class="review-dots" role="tablist" aria-label="Choose a review">
+            <button class="review-dot" type="button" role="tab" aria-label="Show review 1" aria-selected="true"></button>
+            <button class="review-dot" type="button" role="tab" aria-label="Show review 2" aria-selected="false"></button>
+            <button class="review-dot" type="button" role="tab" aria-label="Show review 3" aria-selected="false"></button>
+        </div>
+    </section>
+
+    <footer class="footer contact-section" id="contact">
+        <div class="contact-details">
+            <p class="section-kicker">05 — Reach us</p>
+            <h2>Book a table or ask a<br>question</h2>
+            <div class="contact-list">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Suleja%2C%20Niger%20State%2C%20Nigeria">Suleja, Niger State, Nigeria</a>
+                <a href="tel:+2348000000000">+234 8103646589</a>
+                <a href="mailto:hello@amaraskitchen.ng">hello@amaraskitchen.ng</a>
+            </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" placeholder="Your full name" required>
+
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" placeholder="you@example.com" required>
+
+            <label for="contact-guests">Number of Guests</label>
+            <input id="contact-guests" name="guests" type="number" min="1" placeholder="e.g. 2" required>
+
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="Tell us anything we should know" required></textarea>
+
+            <button type="submit">Send Message</button>
+            <p class="contact-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="footer-bottom">
+            <div class="footer-logo">Amara's <span>Kitchen</span></div>
+            <p>&copy; 2026 Amara's Kitchen. Built by me as a learning project.</p>
+            <a class="back-to-top" href="#top" aria-label="Back to top" title="Back to top">&uarr;</a>
+        </div>
+    </footer>
+    <script src="website.js"></script>
+</body>
+</html>

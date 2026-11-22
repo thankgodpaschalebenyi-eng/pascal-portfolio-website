@@ -1,0 +1,75 @@
+:root {
+  --dark: rgba(8, 10, 16, 0.5);
+  --text: #ffffff;
+  --muted: rgba(255, 255, 255, 0.8);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background: #0c0e14;
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+.wallpaper-wrap {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("car-wallpaper.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.18), rgba(0,0,0,0.26));
+}
+
+.content {
+  position: absolute;
+  left: 48px;
+  bottom: 52px;
+  z-index: 1;
+  color: var(--text);
+}
+
+.tag {
+  margin: 0 0 8px;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 5vw, 6rem);
+  line-height: 1;
+  letter-spacing: -0.06em;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+@media (max-width: 600px) {
+  .content {
+    left: 24px;
+    bottom: 28px;
+  }
+
+  .tag {
+    letter-spacing: 0.12em;
+  }
+}
