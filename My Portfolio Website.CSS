@@ -1734,3 +1734,158 @@ section:not(.hero) h2 {
     color: #00ff88;
     text-shadow: 0 0 10px #00ff88;
 }
+
+/* COLOR THEME TOGGLE */
+
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 13px;
+    border: 1px solid #00ff88;
+    border-radius: 20px;
+    background: transparent;
+    color: white;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+    background: #00ff88;
+    color: #080808;
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+html {
+    color-scheme: dark;
+}
+
+html[data-theme="light"] {
+    color-scheme: light;
+}
+
+html[data-theme="light"] body {
+    background: #f5f7fa;
+    color: #1b1b1b;
+}
+
+html[data-theme="light"] .navbar,
+html[data-theme="light"] .projects,
+html[data-theme="light"] .contact {
+    background: #f5f7fa;
+}
+
+html[data-theme="light"] .intro-loader {
+    background: #f5f7fa;
+}
+
+html[data-theme="light"] .intro-loader h1 {
+    color: #1b1b1b;
+}
+
+html[data-theme="light"] .skill-card,
+html[data-theme="light"] .project-card,
+html[data-theme="light"] .contact-form input,
+html[data-theme="light"] .contact-form textarea,
+html[data-theme="light"] .popup-content {
+    background: #fff;
+}
+
+html[data-theme="light"] .skill-card,
+html[data-theme="light"] .project-card {
+    border-color: #d8dee8;
+}
+
+html[data-theme="light"] .project-image {
+    background: linear-gradient(135deg, #e8edf3, #f8fafc);
+    border-color: #d8dee8;
+}
+
+html[data-theme="light"] .footer {
+    background: #e9edf2;
+    border-color: #d8dee8;
+}
+
+html[data-theme="light"] .footer-bottom {
+    border-color: #d8dee8;
+}
+
+html[data-theme="light"] .logo,
+html[data-theme="light"] .navbar nav a,
+html[data-theme="light"] .hero-text h1,
+html[data-theme="light"] .hero-text h2,
+html[data-theme="light"] .about-text h2,
+html[data-theme="light"] .skill-card h3,
+html[data-theme="light"] .project-content h3,
+html[data-theme="light"] .contact-info a,
+html[data-theme="light"] .contact-form input,
+html[data-theme="light"] .contact-form textarea,
+html[data-theme="light"] .popup-content h2,
+html[data-theme="light"] .email-option,
+html[data-theme="light"] .footer-logo,
+html[data-theme="light"] .footer-links h3,
+html[data-theme="light"] .footer-social h3,
+html[data-theme="light"] .footer-icons a {
+    color: #1b1b1b;
+}
+
+html[data-theme="light"] .description,
+html[data-theme="light"] .about-text p:not(.section-tag),
+html[data-theme="light"] .skill-card p,
+html[data-theme="light"] .project-content p,
+html[data-theme="light"] .contact-text,
+html[data-theme="light"] .popup-content p,
+html[data-theme="light"] .footer-brand p,
+html[data-theme="light"] .footer-links a,
+html[data-theme="light"] .footer-bottom p,
+html[data-theme="light"] .popup-close {
+    color: #555f6d;
+}
+
+html[data-theme="light"] .theme-toggle {
+    color: #1b1b1b;
+}
+
+html[data-theme="light"] .theme-toggle:hover,
+html[data-theme="light"] .theme-toggle:focus-visible {
+    color: #080808;
+}
+
+html[data-theme="light"] .btn.secondary {
+    color: #1b1b1b;
+}
+
+html[data-theme="light"] .social-icons a,
+html[data-theme="light"] .footer-icons a {
+    box-shadow: none;
+}
+
+html[data-theme="light"] .contact-form input,
+html[data-theme="light"] .contact-form textarea {
+    border-color: #c8d0dc;
+}
+
+html[data-theme="light"] .contact-form input::placeholder,
+html[data-theme="light"] .contact-form textarea::placeholder {
+    color: #687281;
+}
+
+html[data-theme="light"] .email-option {
+    background: transparent;
+}
+
+html[data-theme="light"] .popup-cancel {
+    color: #555f6d;
+}
+
+html[data-theme="light"] .popup-cancel:hover {
+    color: #1b1b1b;
+}

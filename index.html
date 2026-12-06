@@ -7,6 +7,17 @@
 
     <title>Paschal | Full Stack Developer</title>
 
+    <script>
+        try {
+            const savedTheme = localStorage.getItem("paschal-theme");
+            if (savedTheme === "light") {
+                document.documentElement.dataset.theme = savedTheme;
+            }
+        } catch (error) {
+            console.warn("Unable to load the saved color theme.", error);
+        }
+    </script>
+
     <link rel="stylesheet" href="My Portfolio Website.CSS">
     
     <link rel="stylesheet"
@@ -45,6 +56,11 @@
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </nav>
+
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            <span>Light mode</span>
+        </button>
 
     </header>
 
@@ -436,6 +452,7 @@
 
 </footer>
 
+    <script src="theme-toggle.js" defer></script>
     <script src="My Portfolio Website.js"></script>
 
 </body>
